@@ -4,16 +4,42 @@ import { FaFacebookF, FaEnvelope , FaLinkedinIn, FaGithub } from "react-icons/fa
 
 const Footer = () => {
   return (
-    <div className='foot-cont'>
-       <div>
-       <ul>
-            <li className='f-list'><FaEnvelope size={20}/>          iamkevinp11@gmail.com</li>
-            <li className='f-list'><FaFacebookF size={20}/>          kevin</li>
-            <li className='f-list'><FaGithub size={20}/>          0ldhands</li>
-            <li className='f-list'><FaLinkedinIn size={20}/>          kevin P</li>
-        </ul>
-       </div>
-    </div>
+    <div
+  style={{
+    display: "flex",
+    justifyContent: "center",
+    padding: "20px",
+    background: "#111",
+  }}
+>
+  <ul
+    style={{
+      display: "flex",
+      listStyle: "none",
+      padding: 0,
+      margin: 0,
+      gap: "40px", // spacing between items
+    }}
+  >
+    <li style={{ display: "flex", alignItems: "center", gap: "10px", color: "#fff" }}>
+      <FaEnvelope size={20} />
+      <span style={{cursor:"pointer"}}>iamkevinp11@gmail.com</span>
+    </li>
+    <li style={{ display: "flex", alignItems: "center", gap: "10px", color: "#fff" }}>
+      <FaFacebookF size={20} />
+      <span style={{cursor:"pointer"}}>kevin</span>
+    </li>
+    <li style={{ display: "flex", alignItems: "center", gap: "10px", color: "#fff" }}>
+      <FaGithub size={20} />
+      <span style={{cursor:"pointer"}}>0ldhands</span>
+    </li>
+    <li style={{ display: "flex", alignItems: "center", gap: "10px", color: "#fff" }}>
+      <FaLinkedinIn size={20} />
+      <span style={{cursor:"pointer"}}>kevin P</span>
+    </li>
+  </ul>
+</div>
+
   )
 }
 

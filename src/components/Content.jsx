@@ -1,6 +1,7 @@
 import "../css/style.css";
 import { Link, Outlet } from "react-router-dom";
 import {SocialIcon} from 'react-social-icons'
+import { motion } from "framer-motion";
 
 const Content = () => {
   return (
@@ -8,10 +9,15 @@ const Content = () => {
       <div className="prof">
         <div className="pfs"></div>
         <div className="bio">
-          <p id="txt">
-            Hi i'm Kevin <br />
-            Web developer
-          </p>
+         <motion.p
+      id="txt"
+      initial={{ opacity: 0, x: 30 }}   // start hidden, moved down
+      animate={{ opacity: 1, x: 0 }}     // fade in + slide up
+      transition={{ duration: 0.8, ease: "easeOut" }}
+    >
+      Hi I'm Kevin <br />
+      Web Developer
+    </motion.p>
           <p
             style={{ color: "black", marginLeft: "70px", marginBottom: "30px" }}
           >

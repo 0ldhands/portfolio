@@ -22,6 +22,7 @@ body{
     display: grid;
     grid-template-columns: 1fr 1fr;
     position: fixed;
+    padding: 1px;
     left: 0;
     top:0;
     width: 100%;
@@ -40,8 +41,9 @@ a{
 }
 
 .foot-cont{
-    position: fixed;
-    left: 0;
+    position: sticky;
+    box-sizing: border-box;
+    padding: 1px;
     bottom: 0;
     width: 100%;
     background-color: black;
@@ -59,10 +61,11 @@ a{
 }
 
 .content{
-    background-color: black;
+    box-sizing: border-box;
+    background-color: rgb(48, 48, 48);
     margin: 5px;
-    margin-top: 55px;
-    height: 590px;
+    margin-top: 60px;
+    height: auto;
     border-radius: 5px;
     color: rgb(255, 255, 255);
     display: grid;
@@ -80,20 +83,21 @@ a{
     border-radius: 5px;
     border: 1px solid gray;
 }
+
 .pfs{
     margin-top: 10px;
-    background-image: url('https://images.pexels.com/photos/771742/pexels-photo-771742.jpeg?auto=compress&cs=tinysrgb&w=600');
+    background-image: url('kev2.jpg');
     width: 200px;
     height: 200px;
     background-size: 100% 100%;
-    border: 1px solid gray;
     border-radius: 50%;
+    box-shadow: 5px 5px 10px gray;
 }
+
 #txt{
     color: black;
     font-size: 4ch;
     font-weight: 300;
-    text-shadow: 5px 5px 5px rgb(167, 165, 165);
 }
 
 .p-list{
@@ -105,6 +109,10 @@ a{
     border-radius: 5px;
 }
 
+.p-list:hover{
+      background-color: #008a35;
+}
+
 .det-list{
     background-color: #0bee62;
     text-decoration: none;
@@ -113,6 +121,10 @@ a{
     margin-bottom: 15px;
     text-align: center;
     border-radius: 5px;
+}
+
+.det-list:hover{
+    background-color: #008a35;
 }
 .uls{
     margin-right: 30px;
